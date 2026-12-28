@@ -1,0 +1,6 @@
+{"chip":"ESP32","parts":[
+  {"file":"bootloader.bin","address":4096},
+  {"file":"partitions.bin","address":32768},
+  {"file":"boot_app0.bin","address":57344},
+  {"file":"app.bin","address":65536}
+]}

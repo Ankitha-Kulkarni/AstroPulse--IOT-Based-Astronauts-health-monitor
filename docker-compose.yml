@@ -1,0 +1,12 @@
+services:
+  astropulse:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Set NODE_ENV=production only when the site is served over HTTPS (cookies become Secure-only).
+      NODE_ENV: development
+      ALLOW_SIGNUP: "true"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AstroPulse | Connect hardware</title>
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+<script src="/setup.js" defer></script>
+</head>
+<body>
+<main style="max-width:480px;margin:32px auto;padding:0 16px">
+  <section class="card">
+    <h1 class="dlg-title">Connect your ESP32</h1>
+    <p class="auth-lead">Plug the board into this computer with a USB data cable, close any Serial Monitor, then fill this in. The button installs the firmware, then sends your settings. Use desktop Chrome or Edge. Your Wi-Fi password goes only to the board, not to this website.</p>
+    <form id="setupForm">
+      <label class="field"><span>Wi-Fi name (2.4 GHz)</span><input type="text" id="ssid" maxlength="32" required></label>
+      <label class="field"><span>Wi-Fi password</span><input type="password" id="pass" maxlength="63" autocomplete="off"></label>
+      <label class="field"><span>Suit</span><select id="suit"></select></label>
+      <button class="btn primary" type="submit" id="go">Install and connect</button>
+    </form>
+    <p id="status" role="status" style="white-space:pre-line"></p>
+    <p><a href="/">Back to dashboard</a></p>
+  </section>
+</main>
+</body>
+</html>

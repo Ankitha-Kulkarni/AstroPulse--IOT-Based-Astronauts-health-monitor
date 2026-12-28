@@ -1,0 +1,13 @@
+{
+  "name": "astropulse",
+  "version": "1.0.0",
+  "description": "AstroPulse: live health monitoring for a smart space suit (pulse, SpO2, gravity load).",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
